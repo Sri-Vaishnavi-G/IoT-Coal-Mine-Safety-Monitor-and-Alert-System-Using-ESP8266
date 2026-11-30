@@ -117,7 +117,7 @@ Underground coal mines face severe hazards from methane leaks, toxic gases, and 
 
     IoT-Coal-Mine-Safety-Monitor-and-Alert-System-Using-ESP8266/
     ├── src/
-    │   └── code.ino             # Main ESP8266 firmware (sensors, OLED, Web Server, ThingSpeak)
+    │   └── main.ino             # Main ESP8266 firmware (sensors, OLED, Web Server, ThingSpeak)
     ├── Block_Diagram.jpeg       # System architecture block diagram
     ├── Hardware_Module.jpeg     # Assembled hardware prototype
     ├── Thingspeak.jpeg          # Live 4-field ThingSpeak cloud dashboard
